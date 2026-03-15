@@ -1,0 +1,17 @@
+# OS
+Thumbs.db
+.DS_Store
+# IDE
+.vscode/
+.idea/
+# Python
+__pycache__/
+*.pyc
+venv/
+# Large data (use Git LFS)
+*.nc
+*.tif
+*.geotiff
+# Temp
+*.tmp
+*.bak
